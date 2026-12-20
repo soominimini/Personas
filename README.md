@@ -1,6 +1,6 @@
 # Pediatric Speech-Language Therapy Personas
 
-We developed five child personas and two practitioner personas with speech-language pathologists (SLPs). Researchers and designers can use these profiles to adapt therapy materials, and evaluate prototypes.
+We developed five child personas and two practitioner personas with speech-language pathologists (SLPs) from the Kick Start Therapy Centre (https://www.kickstarttherapy.com/). Researchers and designers can use these profiles to adapt therapy materials, and evaluate prototypes.
 
 ## Child personas
 
