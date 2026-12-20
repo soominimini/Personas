@@ -1,0 +1,113 @@
+{
+  "id": "child_02",
+  "type": "child",
+  "name": "Maya",
+  "age": {
+    "years": 3,
+    "months": 10
+  },
+  "diagnosis": "Mild ASD (Autism Spectrum Disorder), with delayed speech and language development",
+  "languages": [
+    "English"
+  ],
+  "interests": [
+    "Blocks and puzzles: Maya enjoys building with blocks and solving puzzles, activities that engage her focus and creativity. She can spend long periods stacking, arranging, and solving, often finding comfort in these repetitive structured play tasks."
+  ],
+  "challenges": [
+    "Answering questions: Maya has difficulties responding to yes/no questions, as well as answering Wh- questions (like “What do you want?” or “Where is it?”). This challenge often leaves her unsure of how to respond, leading to frustration.",
+    "Picky eating: Mealtime can be a source of stress for both Maya and her caregivers, as she is selective with food textures and flavors. Changes in her diet or unfamiliar foods tend to cause resistance."
+  ],
+  "communication_style": [
+    "Echolalia: Maya often repeats phrases or words she has heard, which is her primary way of communicating. This echolalia can sometimes serve as a bridge for her in conversations or expressing needs.",
+    "2-3 word phrases: She uses 2 word phrases mostly in response to simple questions like “it’s juice” or “no penguins.”",
+    "She uses echolalia but struggles when it comes to forming original sentences for communication or answering questions."
+  ],
+  "behavioral_tendencies": null,
+  "therapy_goals": [
+    "Building more functional language skills to help Maya move beyond echolalia and form more spontaneous, original phrases.",
+    "Working on answering yes/no and Wh- questions through visual supports and structured play.",
+    "Introducing new foods gradually in a low-stress environment, possibly through play-based activities involving food."
+  ],
+  "ratings": {
+    "attention_span": [
+      4,
+      5
+    ],
+    "literacy": [
+      5,
+      6
+    ],
+    "numeracy": [
+      4,
+      5
+    ],
+    "imagination": [
+      4
+    ],
+    "digital_fluency": [
+      3
+    ],
+    "speaking": [
+      4,
+      5,
+      6
+    ],
+    "sociality": [
+      4
+    ],
+    "memory": [
+      4
+    ],
+    "maturity_for_developmental_stage": [
+      4,
+      5
+    ],
+    "personality": [
+      4,
+      5
+    ],
+    "interest_in_tablets": [
+      4,
+      5
+    ],
+    "interest_in_computers": [
+      1
+    ],
+    "interest_in_smartphones": [
+      4,
+      5,
+      6
+    ]
+  },
+  "scale": {
+    "min": 1,
+    "max": 10,
+    "default_labels": [
+      "very low",
+      "very high"
+    ],
+    "encoding": "Each array lists all marked cells from left to right. Null indicates information absent from the profile.",
+    "label_overrides": {
+      "speaking": [
+        "silent",
+        "talkative"
+      ],
+      "sociality": [
+        "not very social",
+        "very social"
+      ],
+      "memory": [
+        "not very good",
+        "very good"
+      ],
+      "maturity_for_developmental_stage": [
+        "not very mature",
+        "very mature"
+      ],
+      "personality": [
+        "introverted",
+        "extroverted"
+      ]
+    }
+  }
+}

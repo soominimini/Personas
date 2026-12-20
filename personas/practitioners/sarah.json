@@ -1,0 +1,64 @@
+{
+  "id": "practitioner_01",
+  "type": "practitioner",
+  "name": "Sarah Brook",
+  "age": {
+    "years": 25,
+    "months": null
+  },
+  "gender": "Female",
+  "role": "SLP",
+  "education": "Masters degree in Speech Language Pathology",
+  "employment": "Working full time as an SLP in a clinical setting.",
+  "experience": "Less than 2 years of experience.",
+  "family": "Lives with parents and siblings. Has no pets.",
+  "client_relationships": [
+    "Sarah is a young and vibrant SLP who is very excited to work with her clients and maintains a professional yet comforting relation and rapport with families. She’s very dedicated and motivated to practice and pursue her career as an SLP."
+  ],
+  "professional_goals": [
+    "Help children improve language skills and communication abilities.",
+    "Support families in understanding and navigating speech development.",
+    "Encourages client feedback to adapt therapy to their needs."
+  ],
+  "motivations": [
+    "Driven by a passion for helping children reach their full potential.",
+    "Finds joy in witnessing clients' progress and milestones.",
+    "Committed to helping clients regain independence and confidence"
+  ],
+  "frustrations": [
+    "High Caseloads: Managing a large number of clients can lead to burnout and limit the time available for each child.",
+    "Limited Resources: Lack of appropriate materials or technology can hinder effective therapy sessions.",
+    "Parental Involvement: Difficulty engaging parents in the therapy process, leading to inconsistent practice at home."
+  ],
+  "session_challenges": [
+    "Engagement Issues: Struggling to keep young clients focused and motivated during sessions.",
+    "Behavioral Challenges: Managing disruptive behaviors or anxiety in children, which can hinder progress.",
+    "Parental Dynamics: Navigating differing opinions from parents on therapy goals and methods."
+  ],
+  "ratings": {
+    "desktop_devices": [
+      7
+    ],
+    "mobile_devices": [
+      8
+    ],
+    "social_media": [
+      6
+    ],
+    "general_technical_knowledge": [
+      6
+    ],
+    "computer_skills": [
+      7
+    ]
+  },
+  "scale": {
+    "min": 1,
+    "max": 10,
+    "default_labels": [
+      "very low",
+      "very high"
+    ],
+    "encoding": "Each array lists all marked cells from left to right. Null indicates information absent from the profile."
+  }
+}

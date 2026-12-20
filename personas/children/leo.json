@@ -1,0 +1,110 @@
+{
+  "id": "child_01",
+  "type": "child",
+  "name": "Leo",
+  "age": {
+    "years": 2,
+    "months": 5
+  },
+  "diagnosis": "Moderate ASD (Autism Spectrum Disorder), with delayed speech and language development",
+  "languages": [
+    "English",
+    "Gujarati"
+  ],
+  "interests": [
+    "Playing with bubbles: Leo enjoys watching bubbles float and pop, which can be a calming and engaging activity for him.",
+    "Listening to rhymes: He loves the rhythm and repetition in children’s rhymes, often showing excitement through hand gestures or bouncing when he hears them."
+  ],
+  "challenges": [
+    "Frustration with communication: When Leo isn’t understood or can’t make his needs clear, he becomes easily upset. This can happen when he wants a toy or object but can’t ask for it clearly.",
+    "Difficulty expressing emotions: Leo’s frustration comes from not having the full ability to express his feelings or desires through words, leading to challenges in interactions."
+  ],
+  "communication_style": [
+    "Leo is developing meaningful non-verbal gestures, such as pointing or reaching for objects, to communicate his needs.",
+    "He can say a few single words to make requests (like “bub” for bubbles or “up” when he wants to be lifted).",
+    "However, when he cannot express himself verbally or isn’t given something he desires, he gets frustrated, which sometimes leads to meltdowns or distress."
+  ],
+  "behavioral_tendencies": null,
+  "therapy_goals": [
+    "Encouraging the use of more non-verbal gestures and expanding his vocabulary to reduce frustration.",
+    "Creating structured opportunities during play (like with bubbles or rhymes) to help him practice requesting and expressing emotions in safe, familiar environments."
+  ],
+  "personality_note": "Own Agenda",
+  "ratings": {
+    "attention_span": [
+      1
+    ],
+    "literacy": [
+      1
+    ],
+    "numeracy": [
+      1
+    ],
+    "imagination": [
+      1
+    ],
+    "digital_fluency": [
+      1
+    ],
+    "speaking": [
+      1,
+      2
+    ],
+    "sociality": [
+      1,
+      2
+    ],
+    "memory": [
+      1
+    ],
+    "maturity_for_developmental_stage": [
+      1
+    ],
+    "personality": [
+      1,
+      2
+    ],
+    "interest_in_tablets": [
+      5,
+      6
+    ],
+    "interest_in_computers": [
+      1
+    ],
+    "interest_in_smartphones": [
+      5,
+      6
+    ]
+  },
+  "scale": {
+    "min": 1,
+    "max": 10,
+    "default_labels": [
+      "very low",
+      "very high"
+    ],
+    "encoding": "Each array lists all marked cells from left to right. Null indicates information absent from the profile.",
+    "label_overrides": {
+      "speaking": [
+        "silent",
+        "talkative"
+      ],
+      "sociality": [
+        "not very social",
+        "very social"
+      ],
+      "memory": [
+        "not very good",
+        "very good"
+      ],
+      "maturity_for_developmental_stage": [
+        "not very mature",
+        "very mature"
+      ],
+      "personality": [
+        "introverted",
+        "extroverted"
+      ]
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "practitioner_02",
+  "type": "practitioner",
+  "name": "Alex Scianna",
+  "age": {
+    "years": 30,
+    "months": null
+  },
+  "gender": "Female",
+  "role": "CDA",
+  "education": "Communication Disorders Assistant",
+  "employment": "Working as a CDA across various settings such as in home therapy, clinical settings and providing virtual sessions (tele therapy).",
+  "experience": "About 2-3 years of experience.",
+  "family": "Lives with her parents and siblings and has a pet dog.",
+  "client_relationships": [
+    "Alex has a charming and confident personality and is very friendly with students, families and co-workers. She establishes a supportive and collaborative relationship with clients and staff and works closely with parents to ensure consistency in therapy approaches."
+  ],
+  "professional_goals": [
+    "Utilize technology to enhance engagement and learning for young clients.",
+    "Develop individualized therapy plans that incorporate a good mix of games and interactive tools."
+  ],
+  "motivations": [
+    "Passionate about leveraging technology into play based therapy, to make it fun and effective for children.",
+    "Driven by the desire to stay current with advancements in speech therapy techniques.",
+    "Enjoys the flexibility and creativity that teletherapy allows in designing sessions."
+  ],
+  "frustrations": [
+    "Clients may become overly reliant on technology, losing interest in traditional methods.",
+    "Balancing the use of technology and traditional methods can be challenging.",
+    "Must continuously evaluate which tools are most effective for each client."
+  ],
+  "session_challenges": [
+    "Connection Issues: Experiencing technical problems during sessions that disrupt communication opportunities.",
+    "Client Engagement: Finding it challenging to keep clients engaged and focused during virtual sessions.",
+    "Nonverbal Cues: Missing important nonverbal communication signals, which can impact therapy effectiveness."
+  ],
+  "ratings": {
+    "desktop_devices": [
+      10
+    ],
+    "mobile_devices": [
+      10
+    ],
+    "social_media": [
+      9
+    ],
+    "general_technical_knowledge": [
+      9
+    ],
+    "computer_skills": [
+      10
+    ]
+  },
+  "scale": {
+    "min": 1,
+    "max": 10,
+    "default_labels": [
+      "very low",
+      "very high"
+    ],
+    "encoding": "Each array lists all marked cells from left to right. Null indicates information absent from the profile."
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "child_03",
+  "type": "child",
+  "name": "Sophie",
+  "age": {
+    "years": 5,
+    "months": null
+  },
+  "diagnosis": "High-functioning Autism (HFA)",
+  "languages": [
+    "English",
+    "Gujarati"
+  ],
+  "interests": null,
+  "challenges": [
+    "Problem-solving: Sophie has difficulty figuring out solutions to problems, especially if they require multiple steps or creative thinking. She may get stuck on a single idea and need extra guidance to move forward.",
+    "Socializing with peers: Sophie finds it challenging to interact with other children. She may struggle to initiate play, keep up with conversations, or understand the social cues involved in group activities, which can lead to feelings of isolation.",
+    "Articulation errors: Sophie’s speech has some articulation difficulties, making certain words unclear. This can make it harder for others to understand her, which sometimes frustrates her.",
+    "Following 2-3 step commands: Sophie struggles to follow directions that involve multiple steps. She may only complete part of the task or forget what comes next, needing frequent reminders or visual cues.",
+    "Asking questions: Sophie often hesitates to ask questions, possibly due to difficulty forming the right words or feeling unsure of how to express her curiosity."
+  ],
+  "communication_style": null,
+  "behavioral_tendencies": [
+    "Following rules of games: She has a hard time following the structured rules of games, which may cause her to get upset if others point out mistakes. She might not always grasp the fairness or turn-taking required in play.",
+    "Perseveration: Sophie tends to fixate on tasks or topics of interest, repeating them over and over. This can make transitions difficult, as she finds it hard to let go of a task or topic when it’s time to move on.",
+    "Emotional sensitivity: Sophie is highly sensitive to tone of voice. When someone speaks to her in a strict or firm tone, even unintentionally, she can become very emotional and start crying."
+  ],
+  "therapy_goals": [
+    "Working on strategies to improve her problem-solving skills, such as breaking tasks into smaller, manageable steps and providing visual aids.",
+    "Enhancing social communication by practicing conversation skills and turn-taking in small, structured peer interactions.",
+    "Focusing on articulation therapy to reduce speech errors and help Sophie communicate more clearly.",
+    "Teaching Sophie to follow 2-3 step commands through visual supports and repetition.",
+    "Helping her manage emotional responses to tone and practice self-regulation techniques."
+  ],
+  "ratings": {
+    "attention_span": [
+      5,
+      6
+    ],
+    "literacy": [
+      6,
+      7
+    ],
+    "numeracy": [
+      5,
+      6
+    ],
+    "imagination": [
+      4
+    ],
+    "digital_fluency": [
+      4
+    ],
+    "speaking": [
+      6,
+      7
+    ],
+    "sociality": [
+      6,
+      7
+    ],
+    "memory": [
+      5,
+      6
+    ],
+    "maturity_for_developmental_stage": [
+      5,
+      6
+    ],
+    "personality": [
+      4,
+      5
+    ],
+    "interest_in_tablets": [
+      4
+    ],
+    "interest_in_computers": [
+      2,
+      3
+    ],
+    "interest_in_smartphones": [
+      3
+    ]
+  },
+  "scale": {
+    "min": 1,
+    "max": 10,
+    "default_labels": [
+      "very low",
+      "very high"
+    ],
+    "encoding": "Each array lists all marked cells from left to right. Null indicates information absent from the profile.",
+    "label_overrides": {
+      "speaking": [
+        "silent",
+        "talkative"
+      ],
+      "sociality": [
+        "not very social",
+        "very social"
+      ],
+      "memory": [
+        "not very good",
+        "very good"
+      ],
+      "maturity_for_developmental_stage": [
+        "not very mature",
+        "very mature"
+      ],
+      "personality": [
+        "introverted",
+        "extroverted"
+      ]
+    }
+  }
+}

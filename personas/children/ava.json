@@ -1,0 +1,118 @@
+{
+  "id": "child_05",
+  "type": "child",
+  "name": "Ava",
+  "age": {
+    "years": 6,
+    "months": null
+  },
+  "diagnosis": "Severe Autism Spectrum Disorder (ASD)",
+  "languages": [
+    "English",
+    "Punjabi"
+  ],
+  "interests": [
+    "Blowing bubbles: Ava enjoys blowing bubbles, which provides sensory stimulation and serves as a calming activity for her.",
+    "Running and spinning: She spends much of her time engaged in physical activity like running or spinning, which helps her cope with sensory needs.",
+    "Screen time: Watching YouTube videos, TV, or using the phone occupies a significant portion of her day. These activities offer predictability and repetition, which are comforting to her."
+  ],
+  "challenges": [
+    "Speech and language difficulties: Ava’s speech and language development is severely delayed, and she does not use words to communicate. Her reliance on non-verbal gestures makes it hard for others to understand her needs.",
+    "Emotional regulation: When overstimulated or unable to communicate, she may become emotionally distressed, often spitting, screaming, or crying as a result."
+  ],
+  "communication_style": [
+    "Non-verbal: Ava uses gestures to communicate her needs, such as pointing or reaching for objects. She has limited spoken language and relies on non-verbal communication to express herself.",
+    "Limited joint attention: Ava finds it difficult to share focus with others during activities. She rarely engages in joint attention, making interactive tasks and shared play challenging.",
+    "Can wave bye: Though her joint attention is limited, she has learned to wave goodbye as a simple social gesture."
+  ],
+  "behavioral_tendencies": [
+    "Sensory integration issues: Ava experiences sensory overload and seeks sensory input through running, spinning, or repetitive activities like watching YouTube videos or TV. These activities help her self-regulate and find comfort.",
+    "Spitting, screaming, or crying: When frustrated, overstimulated, or unable to communicate her needs, Ava may resort to spitting, screaming, or crying as a way to express distress.",
+    "Not toilet trained: Ava is not yet toilet trained, which requires additional support and guidance in her daily routines."
+  ],
+  "therapy_goals": [
+    "Developing alternative communication methods, such as picture exchange or augmentative and alternative communication (AAC), to help Ava express her needs more effectively.",
+    "Providing sensory integration therapy to help Ava manage sensory overload and self-regulate in more adaptive ways.",
+    "Working on toilet training with structured routines and visual supports.",
+    "Gradually increasing joint attention through highly engaging, sensory-rich activities that encourage shared focus."
+  ],
+  "ratings": {
+    "attention_span": [
+      1,
+      2
+    ],
+    "literacy": [
+      1
+    ],
+    "numeracy": [
+      1
+    ],
+    "imagination": [
+      1
+    ],
+    "digital_fluency": [
+      4,
+      5
+    ],
+    "speaking": [
+      1,
+      2
+    ],
+    "sociality": [
+      1,
+      2
+    ],
+    "memory": [
+      1
+    ],
+    "maturity_for_developmental_stage": [
+      1
+    ],
+    "personality": [
+      1,
+      2
+    ],
+    "interest_in_tablets": [
+      3,
+      4
+    ],
+    "interest_in_computers": [
+      1
+    ],
+    "interest_in_smartphones": [
+      5,
+      6
+    ]
+  },
+  "scale": {
+    "min": 1,
+    "max": 10,
+    "default_labels": [
+      "very low",
+      "very high"
+    ],
+    "encoding": "Each array lists all marked cells from left to right. Null indicates information absent from the profile.",
+    "label_overrides": {
+      "speaking": [
+        "silent",
+        "talkative"
+      ],
+      "sociality": [
+        "not very social",
+        "very social"
+      ],
+      "memory": [
+        "not very good",
+        "very good"
+      ],
+      "maturity_for_developmental_stage": [
+        "not very mature",
+        "very mature"
+      ],
+      "personality": [
+        "introverted",
+        "extroverted"
+      ]
+    }
+  }
+}

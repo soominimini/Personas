@@ -1,0 +1,118 @@
+{
+  "id": "child_04",
+  "type": "child",
+  "name": "Ethan",
+  "age": {
+    "years": 8,
+    "months": null
+  },
+  "diagnosis": "High-functioning Autism (HFA)",
+  "languages": [
+    "English",
+    "Gujarati"
+  ],
+  "interests": null,
+  "challenges": [
+    "Writing tasks: Ethan finds writing challenging, often struggling with letter formation and spacing. He may confuse certain letters (such as b/d or p/q), which affects his ability to write clearly and consistently.",
+    "Comprehension of the main idea: When reading or listening to stories, Ethan has difficulty grasping the main idea or summarizing key points. He may focus on specific details but miss the overall message.",
+    "Social skills and making friends: Ethan struggles with making friends and maintaining conversations. He often finds it hard to stay on topic or engage in back-and-forth dialogue, which makes social interactions feel awkward.",
+    "Avoiding group settings: He tends to shy away from group activities, feeling overwhelmed by the noise or the dynamics of multiple people interacting at once. Ethan prefers one-on-one or solo play.",
+    "Articulation issues: He has some speech articulation difficulties, making certain sounds unclear or mispronounced, which can lead to misunderstandings in conversation.",
+    "Clumsiness: Ethan tends to be physically uncoordinated, often tripping, dropping things, or bumping into objects. His motor skills are less developed than his peers, making some tasks like sports or crafts harder for him."
+  ],
+  "communication_style": null,
+  "behavioral_tendencies": [
+    "Difficulty maintaining topic in conversation: Ethan may drift off-topic during conversations, especially when excited or unsure how to respond. This can make it hard for him to engage in meaningful, sustained discussions.",
+    "Social anxiety: Group settings or social situations with multiple peers can cause him to withdraw or avoid interaction altogether, leading to further isolation from potential friends."
+  ],
+  "therapy_goals": null,
+  "ratings": {
+    "attention_span": [
+      6,
+      7
+    ],
+    "literacy": [
+      5,
+      6
+    ],
+    "numeracy": [
+      5,
+      6,
+      7
+    ],
+    "imagination": [
+      5,
+      6
+    ],
+    "digital_fluency": [
+      7,
+      8
+    ],
+    "speaking": [
+      6,
+      7
+    ],
+    "sociality": [
+      4,
+      5
+    ],
+    "memory": [
+      5,
+      6,
+      7
+    ],
+    "maturity_for_developmental_stage": [
+      5,
+      6,
+      7
+    ],
+    "personality": [
+      4,
+      5
+    ],
+    "interest_in_tablets": [
+      7,
+      8
+    ],
+    "interest_in_computers": [
+      6,
+      7
+    ],
+    "interest_in_smartphones": [
+      6,
+      7,
+      8
+    ]
+  },
+  "scale": {
+    "min": 1,
+    "max": 10,
+    "default_labels": [
+      "very low",
+      "very high"
+    ],
+    "encoding": "Each array lists all marked cells from left to right. Null indicates information absent from the profile.",
+    "label_overrides": {
+      "speaking": [
+        "silent",
+        "talkative"
+      ],
+      "sociality": [
+        "not very social",
+        "very social"
+      ],
+      "memory": [
+        "not very good",
+        "very good"
+      ],
+      "maturity_for_developmental_stage": [
+        "not very mature",
+        "very mature"
+      ],
+      "personality": [
+        "introverted",
+        "extroverted"
+      ]
+    }
+  }
+}
