@@ -1,6 +1,6 @@
 # Pediatric Speech-Language Therapy Personas
 
-We developed five child personas and two practitioner personas with speech-language pathologists (SLPs). Researchers and designers can use these profiles to plan role-play sessions, adapt therapy materials, or evaluate prototypes.
+We developed five child personas and two practitioner personas with speech-language pathologists (SLPs). Researchers and designers can use these profiles to adapt therapy materials, and evaluate prototypes.
 
 ## Child personas
 
