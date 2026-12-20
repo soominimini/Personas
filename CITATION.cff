@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: If you use these personas, please cite our IEEE RO-MAN 2025 paper.
+type: dataset
+title: Pediatric Speech-Language Therapy Personas
+authors:
+- family-names: Shin
+  given-names: Soomin
+- family-names: Chandra
+  given-names: Shruti
+- family-names: Rajan
+  given-names: Archana
+- family-names: Shah
+  given-names: Seema
+- family-names: Dautenhahn
+  given-names: Kerstin
+url: https://github.com/soominimini/Personas
+preferred-citation:
+  type: conference-paper
+  authors:
+  - family-names: Shin
+    given-names: Soomin
+  - family-names: Chandra
+    given-names: Shruti
+  - family-names: Rajan
+    given-names: Archana
+  - family-names: Shah
+    given-names: Seema
+  - family-names: Dautenhahn
+    given-names: Kerstin
+  title: How Co-design and Personas can Inform Game Implementation for Robot-assisted Speech Therapy in Clinical Settings
+  collection-title: 2025 34th IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)
+  year: 2025
+  doi: 10.1109/RO-MAN63969.2025.11217571
+  url: https://ieeexplore.ieee.org/abstract/document/11217571
