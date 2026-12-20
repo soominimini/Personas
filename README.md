@@ -33,12 +33,6 @@ S. Shin, S. Chandra, A. Rajan, S. Shah, and K. Dautenhahn (2025). [How Co-Design
 | Sarah Brook | Speech-language pathologist (SLP) | Under 2 years | Works in a clinic. Manages a large caseload with limited access to therapy materials. |
 | Alex Scianna | Communication disorders assistant (CDA) | 2–3 years | Works in homes, in clinics, and online. Finds it difficult to keep children engaged and notice nonverbal cues during virtual sessions. |
 
-## How to use the personas
 
-1. Choose a child profile based on the communication skill you want to explore.
-2. Choose a practitioner profile that matches the session setting.
-3. Use the full profiles to write a scenario and decide what to observe.
-
-**Example** — Pair Maya with Alex for a virtual puzzle activity. Ask someone playing Alex to show two puzzle pieces and ask Maya which one fits. Observe whether the tool lets Alex see Maya point to a piece while the puzzle is on screen.
 
 These fictional profiles illustrate individual scenarios. Avoid generalizing a persona’s characteristics to everyone of the same age, diagnosis, or profession.
