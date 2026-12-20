@@ -1,6 +1,18 @@
 # Pediatric Speech-Language Therapy Personas
 
+**[Open the interactive persona library →](https://soominimini.github.io/Personas/)**
+
+Browse illustrated profiles, compare two personas, and download selected details as JSON or Markdown. To explore offline, download [index.html](./index.html) and open it in your browser.
+
 We developed five child personas and two practitioner personas with speech-language pathologists (SLPs) from the Kick Start Therapy Centre (https://www.kickstarttherapy.com/). Researchers and designers can use these profiles to adapt therapy materials, and evaluate prototypes.
+
+
+## Related publication
+
+We used these personas to design games for robot-assisted speech therapy in clinical settings. We published the study at IEEE RO-MAN 2025.
+
+S. Shin, S. Chandra, A. Rajan, S. Shah, and K. Dautenhahn (2025). [How Co-Design and Personas Can Inform Game Implementation for Robot-Assisted Speech Therapy in Clinical Settings](https://ieeexplore.ieee.org/abstract/document/11217571). *IEEE RO-MAN 2025*.
+
 
 ## Child personas
 
